@@ -27,9 +27,11 @@ author_profile: true
 
 
 ## Invited Reviewer for Journals & Transactions
+- ACM Transactions on Architecture and Code Optimization (TACO)
 - Device
 - Expert Systems With Applications (ESWA)
 - Future Generation Computer Systems (FGCS)
+- IEEE Micro
 - IEEE Transactions on Computers (TC)
 - IEEE Transactions on Consumer Electronics (TCE)
 - IEEE Transactions on Industrial Informatics (TII)
